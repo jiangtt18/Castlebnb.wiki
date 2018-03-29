@@ -1,7 +1,9 @@
 Welcome!
 
-* MVP List
-* Database Schema
-* Routes
-* Sample State
-* Component Hierarchy with Wireframes
+## Airbnb clone proposal 
+
++ [MVP List](mvp-list)
++ [Database Schema](schema)
++ [Routes](routes)
++ [Sample State](states)
++ [Component Hierarchy with Wireframes](components)
