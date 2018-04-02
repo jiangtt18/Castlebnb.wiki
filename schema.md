@@ -65,3 +65,9 @@
 |num_guests|integer||
 |created_at|datetime|not null|
 |updated_at|datetime|not null
+
+
+##  image
+| column type | data type | details|
+| ----------- | --------- | ------ |
+|room_id |integer|not null|
