@@ -15,12 +15,11 @@
     - <Code>Search Bar </Code>
 
 ## Spots
-  - <Code> SpotsIndexContainer + SpotsIndex</Code>
+  - <Code> SpotsIndexContainer + FeatureSpotsIndex</Code>
     - Route: <Code>/#/home</Code>
-    - state: <Code>spots users</Code>
     - Components
-      - <Code>Spots Index Items </Code>
-        - state: <Code>spots[:id] users[:id]/Code>
+      - <Code>FeatureSpotsIndexItems </Code>
+        - state: <Code>spots[:id] </Code>
 
   - <Code>SpotShowContainer + SpotShow</Code>
      - Route: <Code>/#/spots/:spotId</Code>
@@ -57,11 +56,11 @@
     - Route:  <Code>/#/login and /#/signup]</Code>
     - State:  <Code>errors.login</Code>
 
-## SpotSearch (Or part of Nav?)
-  - <Code>SpotSearchIndexContainer + SpotSearchIndex</Code>
-    - Route: <Code>/#/</Code>
-    - State: <Code>ui</Code>
+
+## SpotSearch 
+  - <Code>SpotSearchContainer + SpotSearchIndex</Code>
+    - Route: <Code>/#/search</Code>
     - Components:
       - <Code>SpotSearchIndexItem</Code>
-      - <Code>State: none </Code>
+    
    
