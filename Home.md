@@ -5,5 +5,5 @@ Welcome!
 + [MVP List](mvp-list)
 + [Database Schema](schema)
 + [Routes](routes)
-+ [Sample State](states)
-+ [Component Hierarchy with Wireframes](components)
++ [Sample State](sample states)
++ [Component Hierarchy with Wireframes](Component Hierarchy) 
