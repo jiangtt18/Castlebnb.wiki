@@ -40,16 +40,16 @@
 | column type | data type | details|
 | ----------- | --------- | ------ |
 |id |integer|not null, primary key|
-|comment|text|not null|
-|star|integer|
 |room_id|integer|not null|
 |booking_id|integer|not null|
 |host_id|integer|not null|
-| accuracy |integer|not null|
-| communication |integer|not null|
-| location |integer|not null|
-| value |integer|not null|
-| checkin |integer|not null|
+|comment|text|not null|
+|star|float|
+| accuracy |float|not null|
+| communication |float|not null|
+| location |float|not null|
+| value |float|not null|
+| checkin |float|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null
 
