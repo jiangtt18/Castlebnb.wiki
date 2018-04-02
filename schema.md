@@ -29,6 +29,8 @@
 |is_wifi|boolean||
 |longitude|float||
 |latitude|float||
+|city|string||
+|country|string||
 |created_at|datetime|not null|
 |updated_at|datetime|not null
 
