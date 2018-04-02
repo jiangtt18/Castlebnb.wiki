@@ -73,3 +73,4 @@
 | column type | data type | details|
 | ----------- | --------- | ------ |
 |room_id |integer|not null|
+|img_url |string|not null|
