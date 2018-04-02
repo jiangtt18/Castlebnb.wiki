@@ -14,24 +14,18 @@
        - <Code>state: session</Code>
     - <Code>Search Bar </Code>
 
-## Spots
+## HomePage
+### Spots
   - <Code> SpotsIndexContainer + FeatureSpotsIndex</Code>
     - Route: <Code>/#/home</Code>
     - Components
       - <Code>FeatureSpotsIndexItems </Code>
         - state: <Code>spots[:id] </Code>
 
-  - <Code>SpotShowContainer + SpotShow</Code>
-     - Route: <Code>/#/spots/:spotId</Code>
-     - State: <Code>spots[:id], users[:id]</Code>
 
-  -  <Code>ProfileIndexContainer +  SpotsIndex</Code>
-     - Route: <Code>/#/users/:userId</Code>
-     - State: <Code>spots, users</Code>
-     - Components:
-       - <Code>SpotIndexItem</Code>
-         - State: <Code>spots[:id], users[:id]</Code>
-## Booking 
+## Spot Show Page
+
+### Booking 
   - <Code>BookingFormContainer + BookingForm</Code>
      - Route: <Code>/#/bookings/new and /#/bookings/:bookingId/edit</Code>
      - State:<Code>errors.BookingForm</Code>
@@ -41,13 +35,18 @@
     - Components
       - <Code>Booking Index Items </Code>
         - state: <Code>booking[:id] users[:id]/Code>
-## Review 
+### Review 
   - <Code>ReviewFormContainer + ReviewForm</Code>
      - State:<Code>errors.ReviewForm<Code>
   - <Code>ReviewIndexContainer + ReviewIndex</Code>
     - <Code>render under spot show page</Code>
     - Components
       - <Code>Review Index Items </Code>
+### OneSpot
+  - <Code>SpotShowContainer + SpotShow</Code>
+     - Route: <Code>/#/spots/:spotId</Code>
+     - State: <Code>spots[:id], users[:id]</Code>
+
         
 
 
