@@ -43,7 +43,6 @@
 |room_id|integer|not null|
 |booking_id|integer|not null|
 |host_id|integer|not null|
-|room_id|integer|not null|
 | accuracy |integer|not null|
 | communication |integer|not null|
 | location |integer|not null|
