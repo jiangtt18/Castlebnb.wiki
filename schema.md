@@ -56,7 +56,7 @@
 |`updated_at`|datetime|not null
 * review belongs to user; 
 * review belongs to spot;
-* Total average star will based on each categories( accuracy,communication,location,value,checkin)
+* Total average star will be based on each categories(accuracy,communication,location,value,checkin)
 
 ##  Booking
 
