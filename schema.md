@@ -12,8 +12,9 @@
 |`img_url`|string|*|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null
-#### user has many bookings; user has many reviews;
-##### *write ensure_img_url method 
+* user has many bookings;
+* user has many reviews;
+* *write ensure_img_url method 
 
 ## Spot
 | column type | data type | details|
@@ -34,7 +35,8 @@
 |`country`|string||
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null
-#### spot has many reviews; spot has many images; spot has many bookings
+* spot has many reviews; 
+* spot has many images; spot has many bookings
 
 ##  Reviews
 
@@ -43,16 +45,18 @@
 |`id` |integer|not null, primary key|
 |`castle_id`|integer|not null, indexed, foreign key|
 |`user_id`|integer|not null, indexed, foreign key|
-|`comment`|text|not null|
-|`star`|float|
-| `accuracy` |float|not null|
-| `communication` |float|not null|
-| `location` |float|not null|
-| `value` |float|not null|
-| `checkin` |float|not null|
+|`comment`|text|allow_nil|
+| `accuracy` |float|not null, include:[1,2,3,4,5]|
+| `communication` |float|not null,include:[1,2,3,4,5]|
+| `location` |float|not null,include:[1,2,3,4,5]|
+| `value` |float|not null,include:[1,2,3,4,5]|
+| `checkin` |float|not null,include:[1,2,3,4,5]|
+| `num_reviewers` |integer|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null
-#### review belongs to user; review belongs to spot;
+* review belongs to user; 
+* review belongs to spot;
+* Total average star will based on each categories( accuracy,communication,location,value,checkin)
 
 ##  Booking
 
@@ -68,7 +72,8 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null
 
-#### booking belongs to user; booking belongs to spot;
+* booking belongs to user; 
+* booking belongs to spot;
 
 ##  CastleImage
 | column type | data type | details|
@@ -77,4 +82,4 @@
 |`castle_id` |integer|not null, indexed, foreign key|
 |`img_url` |string|not null|
 
-#### image belongs to spot
+* image belongs to spot
