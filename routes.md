@@ -10,20 +10,33 @@
 * /booking/:booking_id - booking show
 * /booking/:bookingId/edit -booking edit page
 
-### API EndPoints
+## API EndPoints
 
-### users
-* GET /api/users - returns the user information for the User Search feature
+### Users
 * POST /api/users - sign up 
+* PATCH /api/users - update users info
 
-### bookings
+### Bookings
 
 * GET /api/bookings -fetches relevant bookings
 * GET /api/bookings/:id - fetches one booking
-* POST /api/bookings/new -creates a new booking
+* POST /api/bookings -creates a new booking
 * PATCH /api/bookings/:id -edit a booking
 * DELETE /api/bookings/:id -delete a booking
 
-## rooms 
-* GET /api/rooms -fetch all rooms
-* GET /api/rooms/:id -fetch one room
+### Spots 
+* GET /api/spots -fetch all spots
+* GET /api/spots/:id -show one specific spot
+* POST /api/spots - host can create spot
+
+### Reviews
+* GET /api/reviews -fetches relevant reviews
+* POST /api/reviews -creates a new review
+* PATCH /api/reviews/:id -edit a review
+* DELETE /api/reviews/:id -delete a review
+
+### session 
+* POST /api/session -Sign In 
+* DELETE /api/session/ - Sign out
+
+###  root "static_pages"
