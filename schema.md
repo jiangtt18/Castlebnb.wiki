@@ -41,7 +41,6 @@
 |id |integer|not null, primary key|
 |room_id|integer|not null|
 |booking_id|integer|not null|
-|host_id|integer|not null|
 |comment|text|not null|
 |star|float|
 | accuracy |float|not null|
