@@ -12,7 +12,7 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null
 
-## Spot(room?)
+## Spot
 | column type | data type | details|
 | ----------- | --------- | ------ |
 |id |integer|not null, primary key|
