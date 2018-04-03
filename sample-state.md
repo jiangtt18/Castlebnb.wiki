@@ -1,6 +1,6 @@
 # State
 
-```{
+```JavaScript { 
   entities: {
     rooms: {
       1: {
