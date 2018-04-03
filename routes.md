@@ -35,7 +35,7 @@
 * PATCH /api/reviews/:id -edit a review
 * DELETE /api/reviews/:id -delete a review
 
-### session 
+### Session 
 * POST /api/session -Sign In 
 * DELETE /api/session/ - Sign out
 
