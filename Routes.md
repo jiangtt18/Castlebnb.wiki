@@ -1,14 +1,12 @@
 # Routes
 
-### FrontEnd
-* /login
-* /signup
-* /home -  homepage
-* /rooms/room_id - room show page
-* /users/:userId - user profile
-* /rooms/new - create a booking
-* /booking/:booking_id - booking show
-* /booking/:bookingId/edit -booking edit page
+## FrontEnd
+*  <code>/login </code>
+*  <code>/signup </code>
+*  <code>/home </code> -  homepage
+*  <code>/spots/spot_id</code> - show specific spot
+*  <code>/spots/spot_id/reviews</code> - show featured reviews
+*  <code>/booking/:booking_id/edit</code> -booking edit page
 
 ## API EndPoints
 
