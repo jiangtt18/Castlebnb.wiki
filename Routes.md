@@ -39,4 +39,5 @@
 * POST /api/session -Sign In 
 * DELETE /api/session/ - Sign out
 
-###  root "static_pages"
+###  Root (HTML)
+* root "static_pages"
