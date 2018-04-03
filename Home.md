@@ -1,6 +1,7 @@
 Welcome!
 
-## Airbnb clone proposal 
+[Castlebnb](https://github.com/jiangtt18/Airbnb/wiki/Home/_edit) <br/>
+"Where love birds search for their honeymoon destination"
 
 + [MVP List](mvp-list)
 + [Database Schema](schema)
