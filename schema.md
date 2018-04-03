@@ -36,7 +36,8 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null
 * spot has many reviews; 
-* spot has many images; spot has many bookings
+* spot has many images; 
+* spot has many bookings
 
 ##  Reviews
 
@@ -67,7 +68,8 @@
 |`castle_id`|string|not null, indexed, foreign key|
 |`start_date`|string|not null|
 |`end_date`|string|not null|
-|`price`|string|not null|
+|`pricePerDay`|integer|not null|
+|`days`|integer|not null|
 |`num_guests`|integer||
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null
