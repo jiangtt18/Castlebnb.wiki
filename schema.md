@@ -17,8 +17,6 @@
 | ----------- | --------- | ------ |
 |id |integer|not null, primary key|
 |user_id |integer|not null, foreign key|
-|bed_room|integer ||
-|bath_room|integer ||
 |title|string|not null|
 |description|text||
 |bed_room|integer ||
