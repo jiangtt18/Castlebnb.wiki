@@ -12,6 +12,7 @@
 |img_url|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null
+user has many bookings; user has many reviews;
 
 ## Spot
 | column type | data type | details|
@@ -32,7 +33,7 @@
 |country|string||
 |created_at|datetime|not null|
 |updated_at|datetime|not null
-
+spot has many reviews; spot has many images;
 
 ##  Reviews
 
@@ -50,8 +51,7 @@
 | checkin |float|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null
-
-
+review belongs to user; review belongs to spot
 
 ##  Booking
 
@@ -66,9 +66,12 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null
 
+booking belongs to user
 
 ##  CastleImage
 | column type | data type | details|
 | ----------- | --------- | ------ |
 |room_id |integer|not null|
 |img_url |string|not null|
+
+image belongs to spot
