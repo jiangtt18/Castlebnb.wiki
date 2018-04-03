@@ -12,13 +12,13 @@
 |img_url|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null
-user has many bookings; user has many reviews;
+### user has many bookings; user has many reviews;
 
 ## Spot
 | column type | data type | details|
 | ----------- | --------- | ------ |
 |id |integer|not null, primary key|
-|user_id |integer|not null, foreign key|
+|user_id |integer|not null, indexed, foreign key|
 |title|string|not null|
 |description|text||
 |bed_room|integer ||
@@ -33,15 +33,15 @@ user has many bookings; user has many reviews;
 |country|string||
 |created_at|datetime|not null|
 |updated_at|datetime|not null
-spot has many reviews; spot has many images;
+### spot has many reviews; spot has many images; spot has many bookings
 
 ##  Reviews
 
 | column type | data type | details|
 | ----------- | --------- | ------ |
 |id |integer|not null, primary key|
-|room_id|integer|not null|
-|booking_id|integer|not null|
+|castle_id|integer|not null, indexed, foreign key|
+|user_id|integer|not null, indexed, foreign key|
 |comment|text|not null|
 |star|float|
 | accuracy |float|not null|
@@ -51,14 +51,15 @@ spot has many reviews; spot has many images;
 | checkin |float|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null
-review belongs to user; review belongs to spot
+### review belongs to user; review belongs to spot;
 
 ##  Booking
 
 | column type | data type | details|
 | ----------- | --------- | ------ |
-|user_id |integer|not null|
-|room_id|string|not null|
+|id |integer|not null, primary key|
+|user_id |integer|not null, indexed, foreign key|
+|castle_id|string|not null, indexed, foreign key|
 |start_date|string|not null|
 |end_date|string|not null|
 |price|string|not null|
@@ -66,12 +67,12 @@ review belongs to user; review belongs to spot
 |created_at|datetime|not null|
 |updated_at|datetime|not null
 
-booking belongs to user
+### booking belongs to user; booking belongs to spot;
 
 ##  CastleImage
 | column type | data type | details|
 | ----------- | --------- | ------ |
-|room_id |integer|not null|
+|castle_id |integer|not null, indexed, foreign key|
 |img_url |string|not null|
 
-image belongs to spot
+### image belongs to spot
