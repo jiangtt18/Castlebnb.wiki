@@ -58,7 +58,7 @@
   },
 
   session: {
-    id: 57,
+    userId: 57,
     username: "",
     img_url: ""
   }
