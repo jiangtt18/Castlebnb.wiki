@@ -2,7 +2,9 @@
 1. ### User login/logout/signup
    * able to login/signup with valid inputs
    * create demo for a guest login
-   * only login user is able to edit/create/book castles
+   * Adequate styling
+   * Smooth, bug-free navigation
+   * Adequate and appropriate seeds to demonstrate feature
 
 1. ### A production README 
 1. ### Hosting on Heroku
