@@ -1,6 +1,6 @@
 Welcome!
 
-[Castlebnb](https://github.com/jiangtt18/Airbnb/wiki/Home/_edit) <br/>
+[Castlebnb](https://castlebnb.herokuapp.com/) <br/>
 "Where loving birds search for their honeymoon destination"
 
 + [MVP List](mvp-list)
